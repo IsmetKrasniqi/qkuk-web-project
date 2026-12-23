@@ -15,7 +15,7 @@ Ky projekt është zhvilluar në kuadër të lëndës **Programimi në Ueb nga A
 | Albios Beqiraj | Responsiviteti, Testimi & Projekti me React + UI Library | [@albiosbeqiraj-cmd](https://github.com/albiosbeqiraj-cmd) |
 
 ## 📋 Menaxhimi i Projektit
-* **Kanban Board:** [Shto linkun e GitHub Projects këtu]
+* **Kanban Board:** (https://github.com/users/IsmetKrasniqi/projects/3/views/1)
 * **Workflow:** `To Do` → `In Progress` → `Review` → `Done`
 * **Rregulli i punës:** Asnjë kod nuk bashkohet (merge) direkt në branch-in `main`. Çdo anëtar punon në branch të veçantë dhe hap një **Pull Request** i cili aprovohet nga Team Lead-i.
 
