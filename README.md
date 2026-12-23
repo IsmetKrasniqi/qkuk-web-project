@@ -9,10 +9,10 @@ Ky projekt është zhvilluar në kuadër të lëndës **Programimi në Ueb nga A
 ## 👥 Ekipi dhe Rolet
 | Emri & Mbiemri | Roli në Ekip | GitHub |
 | :--- | :--- | :--- |
-| [Ismet Krasniqi] | **Team Lead** – Ballina, Stilet Globale, GitHub & PR Reviews | [@username](https://github.com/username) |
-| [Erdi Rexha] | Klinikat, Mjekët & JavaScript Modern  | [@username](https://github.com/username) |
-| [Melos Kabashi] | Format e Termineve, Kontakti, Validimi & jQuery | [@username](https://github.com/username) |
-| [Albios Beqiraj] | Responsiviteti, Testimi & Projekti me React + UI Library | [@username](https://github.com/username) |
+| Ismet Krasniqi | **Team Lead** – Ballina, Stilet Globale, GitHub & PR Reviews | [@username](https://github.com/IsmetKrasniqi) |
+| Erdi Rexha | Klinikat, Mjekët & JavaScript Modern  | [@username](https://github.com/erdirexha1) |
+| Melos Kabashi | Format e Termineve, Kontakti, Validimi & jQuery | [@username](https://github.com/meloskabashi-hub) |
+| Albios Beqiraj | Responsiviteti, Testimi & Projekti me React + UI Library | [@username](https://github.com/albiosbeqiraj-cmd) |
 
 ## 📋 Menaxhimi i Projektit
 * **Kanban Board:** [Shto linkun e GitHub Projects këtu]
