@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lista e mjekëve fiktivë dhe oraret shembull sipas klinikave të QKUK-së. Projekt studentor.">
+  <title>Mjekët dhe oraret - QKUK</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/klinikat.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">QKUK</a>
+      <nav aria-label="Navigimi kryesor">
+        <a href="../index.html">Ballina</a>
+        <a href="klinikat.html">Klinikat</a>
+        <a href="mjeket.html" aria-current="page">Mjekët</a>
+        <a href="terminet.html">Terminet</a>
+        <a href="kontakti.html">Kontakti</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Mjekët dhe oraret</h1>
+    <p>Këtu shfaqen mjekët fiktivë dhe oraret shembull të vizitave. Oraret janë vetëm demonstruese dhe nuk pasqyrojnë termine reale.</p>
+
+    <section class="filtri-mjekeve" aria-labelledby="filtri-titulli">
+      <h2 id="filtri-titulli">Filtrimi sipas klinikës</h2>
+      <label for="filtri-klinikes">Zgjidh klinikën:</label>
+      <select id="filtri-klinikes" name="klinika">
+        <option value="">Të gjitha</option>
+        <option value="Kardiologji">Kardiologji</option>
+        <option value="Pediatri">Pediatri</option>
+        <option value="Neurologji">Neurologji</option>
+        <option value="Ortopedi">Ortopedi</option>
+      </select>
+      <p id="numri-mjekeve" aria-live="polite"></p>
+      <p id="numri-te-henen" aria-live="polite"></p>
+    </section>
+
+    <section aria-labelledby="tabela-titulli">
+      <h2 id="tabela-titulli">Oraret shembull</h2>
+      <div class="tabela-wrapper">
+        <table class="tabela-mjekeve">
+          <caption>Lista e mjekëve fiktivë dhe oraret shembull sipas klinikës</caption>
+          <thead>
+            <tr>
+              <th scope="col">Mjeku</th>
+              <th scope="col">Klinika</th>
+              <th scope="col">Dita</th>
+              <th scope="col">Orari</th>
+            </tr>
+          </thead>
+          <tbody id="lista-mjekeve"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="terminet-titulli">
+      <h2 id="terminet-titulli">Cakto një termin</h2>
+      <p>Për të provuar rezervimin demonstrues, kalo te faqja e termineve dhe zgjidhe klinikën manualisht.</p>
+      <a href="terminet.html" class="btn">Shko te terminet</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>QKUK – Projekt studentor – të dhëna demonstruese.</p>
+    </div>
+  </footer>
+
+  <script src="../js/mjeket.js"></script>
+</body>
+</html>
