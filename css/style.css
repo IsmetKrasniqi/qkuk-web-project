@@ -1,0 +1,220 @@
+/* Reset i thjeshtë */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #F4F8FB;
+  color: #10385B;
+  line-height: 1.6;
+}
+
+/* Zona e përbashkët e përmbajtjes */
+.container {
+  width: 92%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* Header dhe Navigimi me Flexbox */
+.site-header {
+  background-color: #10385B;
+  color: #FFFFFF;
+  padding: 16px 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.brand {
+  color: #FFFFFF;
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+nav a {
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: #087568;
+  outline: 2px solid #FFFFFF;
+  outline-offset: 2px;
+}
+
+nav a[aria-current="page"] {
+  background-color: #087568;
+  font-weight: bold;
+}
+
+/* Seksioni Hero me gradient dhe animacion njëherësh */
+.hero {
+  background: linear-gradient(135deg, #10385B, #087568);
+  color: #FFFFFF;
+  padding: 48px 0;
+  margin-bottom: 32px;
+  animation: fadeInHero 0.8s ease-out 1;
+}
+
+@keyframes fadeInHero {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero h1 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  max-width: 680px;
+  margin-bottom: 24px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Seksionet kryesore */
+section.container {
+  margin-bottom: 36px;
+}
+
+h2 {
+  color: #10385B;
+  margin-bottom: 16px;
+}
+
+/* Grid i përbashkët për kartelat */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Kartela e përbashkët */
+.card {
+  background-color: #FFFFFF;
+  border: 1px solid #D5E2EC;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.card h3 {
+  color: #10385B;
+  margin-bottom: 8px;
+}
+
+.card p {
+  margin-bottom: 12px;
+}
+
+.card a {
+  color: #087568;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.card a:hover,
+.card a:focus {
+  text-decoration: underline;
+  outline: 2px solid #087568;
+  outline-offset: 2px;
+}
+
+/* Butonat e përbashkët */
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: 2px solid transparent;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #087568;
+  color: #FFFFFF;
+}
+
+.btn-secondary {
+  background-color: #FFFFFF;
+  color: #10385B;
+  border-color: #10385B;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #065c52;
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus {
+  background-color: #E6EFF5;
+}
+
+.btn:focus {
+  outline: 2px solid #087568;
+  outline-offset: 2px;
+}
+
+/* Lista e udhëzimeve */
+#udhezime {
+  margin-top: 16px;
+  padding-left: 24px;
+  background-color: #FFFFFF;
+  border: 1px solid #D5E2EC;
+  border-radius: 8px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  padding-right: 20px;
+}
+
+#udhezime li {
+  margin-bottom: 8px;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #10385B;
+  color: #FFFFFF;
+  padding: 20px 0;
+  margin-top: 40px;
+  text-align: center;
+}
