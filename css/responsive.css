@@ -1,0 +1,53 @@
+/* Ngarko këtë skedar pas css/style.css në faqet klasike. */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.container img {
+  max-width: 100%;
+  height: auto;
+}
+
+.container nav, nav .container, nav ul {
+  flex-wrap: wrap;
+}
+
+.container form input,
+.container form select,
+.container form textarea {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+/* Rreth tabelës së orareve përdoret një div me klasën tabela. */
+.tabela {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    width: 92%;
+    margin: 0 auto;
+    box-sizing: border-box;
+  }
+
+  .container nav, nav .container, nav ul {
+    gap: 12px;
+  }
+
+  .container form input, .container form select, .container form textarea {
+    font-size: 16px;
+  }
+}
