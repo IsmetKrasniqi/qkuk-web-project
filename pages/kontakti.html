@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakti – QKUK</title>
+  <meta name="description" content="Formular demonstrues kontakti dhe pyetje të shpeshta për prototipin studentor të QKUK.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/format.css">
+</head>
+<body>
+    <header class="site-header">
+  <div class="container header-inner">
+    <a href="../index.html" class="brand">QKUK</a>
+    <nav aria-label="Navigimi kryesor">
+      <a href="../index.html">Ballina</a>
+      <a href="klinikat.html">Klinikat</a>
+      <a href="mjeket.html" >Mjekët</a>
+      <a href="terminet.html">Terminet</a>
+      <a href="kontakti.html" aria-current="page">Kontakti</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container">
+    <h1>Kontakti</h1>
+    <p>Projekt studentor – të dhëna demonstruese.</p>
+    <p><strong>Vetëm për demonstrim. Përdorni të dhëna fiktive.</strong></p>
+
+    <form id="formaKontaktit" class="card">
+      <div class="fusha">
+        <label for="emailKontakti">Email për demonstrim</label>
+        <input id="emailKontakti" type="email" required aria-describedby="gabimEmailKontakti">
+        <p id="gabimEmailKontakti" class="gabim"></p>
+      </div>
+
+      <div class="fusha">
+        <label for="tema">Tema</label>
+        <input id="tema" type="text" required aria-describedby="gabimTema">
+        <p id="gabimTema" class="gabim"></p>
+      </div>
+
+      <div class="fusha">
+        <label for="mesazhi">Mesazhi</label>
+        <textarea id="mesazhi" rows="4" required aria-describedby="gabimMesazhi"></textarea>
+        <p id="gabimMesazhi" class="gabim"></p>
+      </div>
+
+      <div class="butonat">
+        <button type="submit" class="btn">Provo dërgimin</button>
+        <button type="reset" class="btn">Pastro</button>
+      </div>
+    </form>
+
+    <div id="rezultatiKontaktit" role="status" aria-live="polite"></div>
+
+    <section class="card pyetjet">
+      <h2>Pyetje të shpeshta</h2>
+
+      <div class="faq-item">
+        <button type="button" id="pyetja1" class="btn-faq">
+          A krijohet një termin i vërtetë?
+        </button>
+        <div id="pergjigjja1" class="faq-pergjigje">
+          <p>Jo. Ky është një ushtrim universitar dhe nuk rezervon termin real.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" id="pyetja2" class="btn-faq">
+          Ku mund t’i shikoj oraret shembull?
+        </button>
+        <div id="pergjigjja2" class="faq-pergjigje">
+          <p>Oraret shembull mund t’i shikoni te faqja <a href="mjeket.html">Mjekët</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <p>QKUK – Projekt studentor – të dhëna demonstruese.</p>
+  </div>
+</footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="../js/kontakti.js"></script>
+</body>
+</html>

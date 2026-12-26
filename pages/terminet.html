@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terminet - QKUK</title>
+  <meta name="description" content="Simulim i caktimit të termineve në QKUK - projekt studentor me të dhëna demonstruese.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/format.css">
+</head>
+<body>
+ <header class="site-header">
+  <div class="container header-inner">
+    <a href="../index.html" class="brand">QKUK</a>
+    <nav aria-label="Navigimi kryesor">
+      <a href="../index.html">Ballina</a>
+      <a href="klinikat.html" aria-current="page">Klinikat</a>
+      <a href="mjeket.html">Mjekët</a>
+      <a href="terminet.html">Terminet</a>
+      <a href="kontakti.html">Kontakti</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container">
+    <h1>Caktimi i termineve</h1>
+    <p>Projekt studentor - të dhëna demonstruese.</p>
+    <p><strong>Vetëm për demonstrim. Përdorni të dhëna fiktive.</strong></p>
+
+<form id="formaTerminit" class="card">
+      <div class="fusha">
+        <label for="emri">Emri për demonstrim</label>
+        <input id="emri" type="text" required aria-describedby="gabimEmri">
+        <p id="gabimEmri" class="gabim"></p>
+      </div>
+
+      <div class="fusha">
+        <label for="email">Email për demonstrim</label>
+        <input id="email" type="email" required aria-describedby="gabimEmail">
+        <p id="gabimEmail" class="gabim"></p>
+      </div>
+
+      <div class="fusha">
+        <label for="klinika">Klinika</label>
+        <select id="klinika" required aria-describedby="gabimKlinika">
+          <option value="">-- Zgjidh klinikën --</option>
+          <option value="Kardiologji">Kardiologji</option>
+          <option value="Pediatri">Pediatri</option>
+          <option value="Neurologji">Neurologji</option>
+          <option value="Ortopedi">Ortopedi</option>
+        </select>
+        <p id="gabimKlinika" class="gabim"></p>
+      </div>
+
+      <div class="fusha">
+        <label for="data">Data</label>
+        <input id="data" type="date" required aria-describedby="gabimData">
+        <p id="gabimData" class="gabim"></p>
+      </div>
+
+      <div class="fusha">
+        <label for="ora">Ora</label>
+        <select id="ora" required aria-describedby="gabimOra">
+          <option value="">-- Zgjidh orën --</option>
+          <option value="09:00">09:00</option>
+          <option value="11:30">11:30</option>
+          <option value="14:00">14:00</option>
+        </select>
+        <p id="gabimOra" class="gabim"></p>
+      </div>
+
+      <div class="butonat">
+        <button type="submit" id="btnSubmit" class="btn">Provo rezervimin</button>
+        <button type="reset" class="btn">Pastro</button>
+      </div>
+    </form>
+
+    <div id="rezultatiTerminit" role="status" aria-live="polite"></div>
+  </main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>QKUK – Projekt studentor – të dhëna demonstruese.</p>
+  </div>
+</footer>
+</body>
+<script src="../js/terminet.js"></script>
+</body>
+</html>
