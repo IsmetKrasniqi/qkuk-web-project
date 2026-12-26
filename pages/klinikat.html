@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="sq">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +8,9 @@
   <title>Klinikat | QKUK</title>
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/klinikat.css">
 </head>
+
 <body>
   <header class="site-header">
     <div class="container header-inner">
@@ -22,20 +25,22 @@
     </div>
   </header>
 
-  <main class="container">
+  <main class="container faqja-klinikat">
     <section>
       <h1>Klinikat</h1>
-      <p>Shfleto dhe kërko klinikat shembull. Ky është një projekt studentor me të dhëna demonstruese, vetëm për orientim dhe pa këshilla mjekësore.</p>
+      <p>Shfleto dhe kërko klinikat shembull. Ky është një projekt studentor me të dhëna demonstruese, vetëm për
+        orientim dhe pa këshilla mjekësore.</p>
     </section>
 
-    <section aria-labelledby="titulli-kerkimit">
+    <section class="kerkim-klinikat" aria-labelledby="titulli-kerkimit">
       <h2 id="titulli-kerkimit">Kërko një klinikë</h2>
-      <div>
+      <div class="kerkim-rreshti">
         <label for="kerko-kliniken">Emri i klinikës</label>
         <input type="text" id="kerko-kliniken" placeholder="p.sh. pediat ose kard">
         <button type="button" id="butoni-pastro" class="btn">Pastro</button>
       </div>
-      <p id="numri-rezultateve"></p>
+      <p id="numri-rezultateve" aria-live="polite"></p>
+      <p id="emrat-rezultateve" aria-live="polite"></p>
     </section>
 
     <section aria-labelledby="titulli-listes">
@@ -52,4 +57,5 @@
 
   <script src="../js/klinikat.js"></script>
 </body>
+
 </html>
