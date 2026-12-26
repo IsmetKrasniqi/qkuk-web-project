@@ -1,0 +1,162 @@
+.faqja-klinikat {
+  font-family: Arial, sans-serif;
+  color: #10385B;
+  padding-bottom: 2rem;
+}
+
+.kerkim-klinikat {
+  box-sizing: border-box;
+  background-color: #F4F8FB;
+  border: 1px solid #10385B;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.kerkim-klinikat h2 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  color: #10385B;
+}
+
+.kerkim-rreshti {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.kerkim-klinikat label {
+  font-weight: 600;
+  color: #10385B;
+}
+
+#kerko-kliniken {
+  box-sizing: border-box;
+  flex: 1 1 220px;
+  max-width: 360px;
+  padding: 0.55rem 0.75rem;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  color: #10385B;
+  background-color: #FFFFFF;
+  border: 1px solid #10385B;
+  border-radius: 4px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#kerko-kliniken:focus,
+.faqja-klinikat .btn:focus-visible {
+  outline: 3px solid #087568;
+  outline-offset: 2px;
+  border-color: #087568;
+}
+
+#numri-rezultateve,
+#emrat-rezultateve {
+  margin: 0.35rem 0 0;
+}
+
+.faqja-klinikat #lista-klinikave {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.kartela-klinike {
+  box-sizing: border-box;
+  background-color: #FFFFFF;
+  border: 1px solid #D5E2EC;
+  border-radius: 8px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  box-shadow: 0 2px 6px rgba(16, 56, 91, 0.08);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.kartela-klinike:hover {
+  transform: translateY(-2px);
+  border-color: #087568;
+}
+
+.foto-klinike {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 6px;
+  background-color: #F4F8FB;
+}
+
+.kartela-klinike h3 {
+  margin: 0.25rem 0 0;
+  color: #10385B;
+}
+
+.kartela-klinike p {
+  margin: 0;
+  flex-grow: 1;
+}
+
+.faqja-klinikat .btn {
+  display: inline-block;
+  padding: 0.55rem 1rem;
+  background-color: #10385B;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 4px;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.kartela-klinike .btn {
+  align-self: flex-start;
+}
+
+.faqja-klinikat .btn:hover {
+  background-color: #087568;
+  color: #FFFFFF;
+}
+
+.pa-rezultate {
+  grid-column: 1 / -1;
+  background-color: #F4F8FB;
+  border: 1px solid #10385B;
+  border-radius: 6px;
+  padding: 1rem;
+  color: #10385B;
+  font-weight: 600;
+}
+
+@media (max-width: 960px) {
+  .faqja-klinikat #lista-klinikave {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .faqja-klinikat #lista-klinikave {
+    grid-template-columns: 1fr;
+  }
+
+  .kerkim-rreshti {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  #kerko-kliniken,
+  #butoni-pastro {
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: none;
+  }
+}
