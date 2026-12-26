@@ -112,6 +112,7 @@ main.container > p {
 
 .btn:hover {
   background-color: #065A50;
+  transform: none;
 }
 
 .btn[type="reset"] {
