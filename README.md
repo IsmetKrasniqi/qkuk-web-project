@@ -23,11 +23,11 @@ Ky projekt është zhvilluar në kuadër të lëndës **Programimi në Ueb nga A
 * **HTML5** – Strukturë semantike, SEO, forma dhe tabela të aksesueshme.
 * **CSS3** – Flexbox, Grid, variabla, animacione (`@keyframes`), pseudo-klasa dhe dizajn responsiv (desktop, tablet, mobile).
 * **JavaScript (ES6+) & jQuery** – Manipulimi i DOM-it, validimi i formave, datat, stringjet, `map`/`filter`/`reduce`, `setTimeout`.
-* **React + UI Library** – Projekt i veçantë brenda dosjes `react-qkuk/` ku është replikuar njëra nga faqet kryesore me komponentë, `props` dhe `state`.
+* **React + UI Library** – Projekt i veçantë brenda dosjes [`react/`](react/README.md) ku është replikuar njëra nga faqet kryesore me komponentë, `props` dhe `state`.
 
 ## 📁 Struktura e Projektit
 ```text
-fiek-ueb-qkuk-2026/
+qkuk-web-project/
 ├── index.html          # Faqja kryesore (Ballina)
 ├── pages/
 │   ├── klinikat.html   # Lista dhe filtrimi i klinikave
@@ -36,6 +36,11 @@ fiek-ueb-qkuk-2026/
 │   └── kontakti.html   # Kontakti dhe emergjenca
 ├── css/                # Stilet globale dhe responsive
 ├── js/                 # Funksionalitetet dinamike dhe validimet
-├── assets/img/         # Imazhet e projektit
-├── react-qkuk/         # Replikimi i një faqeje me React + UI Library
+├── assets/images/      # Imazhet e projektit
+├── react/              # Klinikat me React dhe Bootstrap
 └── README.md
+```
+
+## Running the project
+
+From the repository root, run `cd react`, `npm ci` and `npm run dev`. Open the local URL printed by Vite for Ballina. Open `/react/` on the same server for the React version of Klinikat. See the [setup guide](react/README.md) and [browser checks](TESTIMI.md).
