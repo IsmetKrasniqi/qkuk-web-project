@@ -140,6 +140,8 @@
   .tabela-mjekeve td {
     padding: 0.65rem 0.75rem;
     font-size: 0.95rem;
+  }
+}
 
 .kerkim-klinikat h2 {
   margin-top: 0;
@@ -286,6 +288,5 @@
     flex: 0 0 auto;
     width: 100%;
     max-width: none;
-  main
   }
 }
